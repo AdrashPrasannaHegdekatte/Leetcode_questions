@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0486-predict-the-winner) |
 | [0502-ipo](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0502-ipo) |
 | [0528-random-pick-with-weight](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0528-random-pick-with-weight) |
+| [0542-01-matrix](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0542-01-matrix](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/1020-number-of-enclaves) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0513-find-bottom-left-tree-value](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0542-01-matrix](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0542-01-matrix) |
 | [0623-add-one-row-to-tree](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0623-add-one-row-to-tree) |
 | [0695-max-area-of-island](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0743-network-delay-time) |
@@ -491,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0313-super-ugly-number](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0313-super-ugly-number) |
 | [0410-split-array-largest-sum](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0410-split-array-largest-sum) |
 | [0486-predict-the-winner](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0486-predict-the-winner) |
+| [0542-01-matrix](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0542-01-matrix) |
 | [0877-stone-game](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/0907-sum-of-subarray-minimums) |
 | [2054-two-best-non-overlapping-events](https://github.com/AdrashPrasannaHegdekatte/Leetcode_questions/tree/master/2054-two-best-non-overlapping-events) |
